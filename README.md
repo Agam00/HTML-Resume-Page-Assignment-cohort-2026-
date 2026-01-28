@@ -26,7 +26,8 @@ https://github.com/Agam00/HTML-Resume-Page-Assignment-cohort-2026-.git
 - Contact Details
 
 ## 📸 Screenshots
-(Add 1–2 screenshots of your resume page here)
+<img width="851" height="843" alt="Screenshot 2026-01-28 063753" src="https://github.com/user-attachments/assets/50719773-4f02-4b92-a215-aff56830459b" />
+
 
 ## 📝 Setup Instructions
 1. Clone the repository  
